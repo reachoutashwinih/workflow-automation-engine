@@ -1,0 +1,27 @@
+{
+    "0": [
+        {
+            "state": "RECEIVED",
+            "timestamp": "2026-06-02T19:05:45.925675"
+        },
+        {
+            "state": "CLASSIFIED",
+            "category": "General",
+            "timestamp": "2026-06-02T19:05:45.926162"
+        },
+        {
+            "state": "PRIORITIZED",
+            "priority": "Low",
+            "timestamp": "2026-06-02T19:05:45.926415"
+        },
+        {
+            "state": "ROUTED",
+            "team": "Help Desk",
+            "timestamp": "2026-06-02T19:05:45.926513"
+        },
+        {
+            "state": "COMPLETED",
+            "timestamp": "2026-06-02T19:05:45.926612"
+        }
+    ]
+}
